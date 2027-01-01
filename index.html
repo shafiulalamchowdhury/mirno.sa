@@ -1,956 +1,887 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mirno Venture Company | Building Essential Ventures Across Saudi Arabia</title>
-  <meta name="description" content="Mirno Venture Company (mirno.sa, CR 7051849649) is a Saudi multi-sector holding company operating across education, hospitality, specialty coffee, cloud infrastructure, and workforce solutions.">
+  <meta name="description"
+    content="Mirno Venture Company (mirno.sa) is a Saudi multi-sector holding company operating across educational services, IT solutions, restaurants & coffee shops, and infrastructure development.">
   <meta name="theme-color" content="#0A0A0A">
   <meta property="og:title" content="Mirno Venture Company — mirno.sa">
-  <meta property="og:description" content="A multi-sector holding company building essential ventures across Saudi Arabia.">
+  <meta property="og:description"
+    content="A multi-sector holding company building essential ventures across Saudi Arabia.">
   <meta property="og:type" content="website">
 
   <!-- Google Fonts: Plus Jakarta Sans, Inter, IBM Plex Sans Arabic -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- Preload Hero Visual -->
   <link rel="preload" as="image" href="assets/hero-architecture.jpg">
 
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="styles.css?v=20270101">
+  <script defer src="script.js?v=20270101"></script>
+  <script defer src="consent.js?v=20270101"></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to main content</a>
 
-  <!-- Minimal Fixed Header -->
-  <header class="site-header" id="site-header">
-    <div class="header-inner">
-      <a class="brand-wordmark" href="#top" aria-label="Mirno Venture Company — Home">
-        <span>MIRNO</span><span class="brand-dot" aria-hidden="true">.</span>
-      </a>
+  <div class="page-frame">
+    <!-- Minimal Fixed Header -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand-wordmark" href="#top" aria-label="Mirno Venture Company — Home">
+          <span>MIRNO</span><span class="brand-dot" aria-hidden="true">.</span>
+        </a>
 
-      <nav class="site-nav" aria-label="Primary" data-i18n-aria-label="nav_aria_label">
-        <ul class="nav-list">
-          <li><a class="nav-link" href="#ventures" data-i18n="nav_ventures">Ventures</a></li>
-          <li><a class="nav-link" href="#about" data-i18n="nav_about">About</a></li>
-          <li><a class="nav-link" href="#updates" data-i18n="nav_updates">Updates</a></li>
-          <li><a class="nav-link" href="#partners" data-i18n="nav_partner">Partner</a></li>
-        </ul>
-      </nav>
+        <nav class="site-nav" aria-label="Primary" data-i18n-aria-label="nav_aria_label">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#ventures" data-i18n="nav_ventures">Ventures</a></li>
+            <li><a class="nav-link" href="#about" data-i18n="nav_about">About</a></li>
+            <li><a class="nav-link" href="#updates" data-i18n="nav_updates">Updates</a></li>
+            <li><a class="nav-link" href="#partners" data-i18n="nav_partner">Partner</a></li>
+          </ul>
+        </nav>
 
-      <div class="header-actions">
-        <button
-          type="button"
-          class="lang-toggle"
-          id="lang-toggle"
-          aria-label="Switch language to Arabic"
-        >
-          <span class="lang-option is-active" data-lang-label="en">EN</span>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <span class="lang-option" data-lang-label="ar" lang="ar">العربية</span>
-        </button>
-
-        <button
-          type="button"
-          class="btn btn-header"
-          data-open-inquiry
-          data-i18n="nav_contact"
-        >
-          Contact
-        </button>
-
-        <button
-          type="button"
-          class="menu-toggle"
-          id="menu-open"
-          aria-label="Open navigation menu"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-          data-i18n-aria-label="menu_open_aria"
-        >
-          <span class="menu-icon" aria-hidden="true">
-            <span></span>
-            <span></span>
-          </span>
-          <span class="visually-hidden" data-i18n="menu_label">Menu</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile Navigation Drawer (native modal dialog) -->
-  <dialog class="mobile-drawer" id="mobile-drawer" closedby="any" aria-label="Mobile navigation" data-i18n-aria-label="mobile_nav_aria">
-    <div class="drawer-panel">
-      <div class="drawer-header">
-        <span class="brand-wordmark drawer-brand">MIRNO<span class="brand-dot" aria-hidden="true">.</span></span>
-        <button
-          type="button"
-          class="drawer-close"
-          id="menu-close"
-          aria-label="Close navigation menu"
-          data-i18n-aria-label="menu_close_aria"
-          autofocus
-        >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
-      </div>
-
-      <nav class="drawer-nav" aria-label="Mobile primary" data-i18n-aria-label="nav_aria_label">
-        <ul class="drawer-list">
-          <li>
-            <a class="drawer-link" href="#ventures">
-              <span class="drawer-index">01</span>
-              <span data-i18n="nav_ventures">Ventures</span>
-            </a>
-          </li>
-          <li>
-            <a class="drawer-link" href="#about">
-              <span class="drawer-index">02</span>
-              <span data-i18n="nav_about">About</span>
-            </a>
-          </li>
-          <li>
-            <a class="drawer-link" href="#updates">
-              <span class="drawer-index">03</span>
-              <span data-i18n="nav_updates">Updates</span>
-            </a>
-          </li>
-          <li>
-            <a class="drawer-link" href="#partners">
-              <span class="drawer-index">04</span>
-              <span data-i18n="nav_partner">Partner</span>
-            </a>
-          </li>
-        </ul>
-      </nav>
-
-      <div class="drawer-footer">
-        <button type="button" class="btn btn-primary drawer-cta" data-open-inquiry data-close-drawer>
-          <span data-i18n="hero_cta_secondary">Partner With Us</span>
-          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
-
-        <div class="drawer-meta">
-          <button type="button" class="lang-toggle drawer-lang-toggle" data-lang-switch>
+        <div class="header-actions">
+          <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language to Arabic">
             <span class="lang-option is-active" data-lang-label="en">EN</span>
             <span class="lang-sep" aria-hidden="true">|</span>
             <span class="lang-option" data-lang-label="ar" lang="ar">العربية</span>
           </button>
-          <p class="drawer-cr"><span data-i18n="cr_label">CR</span> <span class="tabular">7051849649</span></p>
+
+          <button type="button" class="btn btn-header" data-open-inquiry data-i18n="nav_contact">
+            Contact
+          </button>
+
+          <button type="button" class="menu-toggle" id="menu-open" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria-label="menu_open_aria">
+            <span class="menu-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+            <span class="visually-hidden" data-i18n="menu_label">Menu</span>
+          </button>
         </div>
       </div>
-    </div>
-  </dialog>
+    </header>
 
-  <main id="main-content">
-    <!-- 2. Editorial Full-Bleed Hero (Light Alabaster + Framed Architectural Canvas) -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-inner container">
-        <div class="hero-eyebrow">
-          <span class="eyebrow-rule" aria-hidden="true"></span>
-          <span data-i18n="hero_eyebrow">Kingdom of Saudi Arabia — Multi-Sector Holding</span>
-          <span class="eyebrow-divider" aria-hidden="true">/</span>
-          <span class="tabular eyebrow-cr"><span data-i18n="cr_short">CR</span> 7051849649</span>
+    <!-- Mobile Navigation Drawer (native modal dialog) -->
+    <dialog class="mobile-drawer" id="mobile-drawer" closedby="any" aria-label="Mobile navigation"
+      data-i18n-aria-label="mobile_nav_aria">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <span class="brand-wordmark drawer-brand">MIRNO<span class="brand-dot" aria-hidden="true">.</span></span>
+          <button type="button" class="drawer-close" id="menu-close" aria-label="Close navigation menu"
+            data-i18n-aria-label="menu_close_aria" autofocus>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </button>
         </div>
 
-        <div class="hero-copy-grid">
-          <h1 class="hero-title" id="hero-title" data-i18n="hero_headline">
-            Building Essential Ventures Across Saudi Arabia.
-          </h1>
-
-          <div class="hero-side">
-            <p class="hero-subtitle" data-i18n="hero_subheadline">
-              A multi-sector holding company operating across education, hospitality, technology, and workforce solutions.
-            </p>
-
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#ventures">
-                <span data-i18n="hero_cta_primary">Explore Our Ventures</span>
-                <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-                </svg>
+        <nav class="drawer-nav" aria-label="Mobile primary" data-i18n-aria-label="nav_aria_label">
+          <ul class="drawer-list">
+            <li>
+              <a class="drawer-link" href="#ventures">
+                <span class="drawer-index">01</span>
+                <span data-i18n="nav_ventures">Ventures</span>
               </a>
-              <button type="button" class="btn btn-outline-dark" data-open-inquiry>
-                <span data-i18n="hero_cta_secondary">Partner With Us</span>
-              </button>
+            </li>
+            <li>
+              <a class="drawer-link" href="#about">
+                <span class="drawer-index">02</span>
+                <span data-i18n="nav_about">About</span>
+              </a>
+            </li>
+            <li>
+              <a class="drawer-link" href="#updates">
+                <span class="drawer-index">03</span>
+                <span data-i18n="nav_updates">Updates</span>
+              </a>
+            </li>
+            <li>
+              <a class="drawer-link" href="#partners">
+                <span class="drawer-index">04</span>
+                <span data-i18n="nav_partner">Partner</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="drawer-footer">
+          <button type="button" class="btn btn-primary drawer-cta" data-open-inquiry data-close-drawer>
+            <span data-i18n="hero_cta_secondary">Partner With Us</span>
+            <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </button>
+
+          <div class="drawer-meta">
+            <button type="button" class="lang-toggle drawer-lang-toggle" data-lang-switch>
+              <span class="lang-option is-active" data-lang-label="en">EN</span>
+              <span class="lang-sep" aria-hidden="true">|</span>
+              <span class="lang-option" data-lang-label="ar" lang="ar">العربية</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <main id="main-content">
+      <!-- 2. Spacious Atmospheric Hero (Text Overlaid on Top-to-Bottom Faded Backdrop) -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img src="assets/hero-architecture.jpg" alt="" class="hero-image" width="1920" height="1080"
+            fetchpriority="high">
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="hero-inner container">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span data-i18n="hero_eyebrow">ALIGNED WITH SAUDI VISION 2030</span>
+          </div>
+
+          <div class="hero-copy-grid">
+            <h1 class="hero-title" id="hero-title">
+              <span data-i18n="hero_headline_before">Building Essential</span>
+              <mark class="hero-selected" data-i18n="hero_headline_mark">Ventures</mark>
+              <span data-i18n="hero_headline_after">Across Saudi Arabia.</span>
+            </h1>
+
+            <div class="hero-side">
+              <p class="hero-subtitle" data-i18n="hero_subheadline">
+                A multi-sector holding company operating across educational services, IT solutions, restaurants &amp;
+                coffee shops, and infrastructure development.
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#ventures">
+                  <span data-i18n="hero_cta_primary">Explore Our Ventures</span>
+                  <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-outline-dark" data-open-inquiry>
+                  <span data-i18n="hero_cta_secondary">Partner With Us</span>
+                </button>
+              </div>
             </div>
           </div>
+
         </div>
 
         <div class="hero-bottom">
-          <div class="hero-presence">
-            <span data-i18n="city_riyadh">Riyadh</span>
-            <span class="dot-sep" aria-hidden="true">·</span>
-            <span data-i18n="city_abha">Abha</span>
-            <span class="dot-sep" aria-hidden="true">·</span>
-            <span data-i18n="city_khamis">Khamis Mushait</span>
-          </div>
+          <div class="hero-bottom-inner container">
+            <div class="hero-presence">
+              <span data-i18n="city_riyadh">Riyadh</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span data-i18n="city_abha">Abha</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span data-i18n="city_khamis">Khamis Mushait</span>
+            </div>
 
-          <a class="scroll-indicator" href="#about" aria-label="Scroll down to About section" data-i18n-aria-label="scroll_down_aria">
-            <span class="scroll-label" data-i18n="scroll_down">SCROLL DOWN</span>
-            <span class="scroll-track" aria-hidden="true">
-              <span class="scroll-line"></span>
-            </span>
-          </a>
+            <a class="scroll-indicator" href="#about" aria-label="Scroll down to About section"
+              data-i18n-aria-label="scroll_down_aria">
+              <span class="scroll-label" data-i18n="scroll_down">SCROLL DOWN</span>
+              <span class="scroll-arrow-wrap" aria-hidden="true">
+                <svg class="scroll-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M7 2V12M7 12L3 8M7 12L11 8" stroke="currentColor" stroke-width="1.4" />
+                </svg>
+              </span>
+            </a>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div class="hero-media" aria-hidden="true">
-        <img
-          src="assets/hero-architecture.jpg"
-          alt=""
-          class="hero-image"
-          width="1920"
-          height="1080"
-          fetchpriority="high"
-        >
-        <div class="hero-scrim"></div>
-      </div>
-    </section>
-
-    <!-- 3. Editorial Statement & Numbers Strip -->
-    <section class="section section-white about-section" id="about" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="statement-grid reveal">
-          <div class="statement-aside">
-            <p class="section-index">
-              <span class="index-num tabular">00</span>
-              <span class="index-slash" aria-hidden="true">/</span>
-              <span data-i18n="about_kicker">The Holding</span>
-            </p>
-            <p class="aside-note" data-i18n="about_aside">
-              Disciplined operators building durable institutions in the Kingdom's essential service sectors.
-            </p>
-          </div>
-
-          <div class="statement-main">
-            <h2 class="statement-heading" id="about-heading" data-i18n="about_headline">
-              Engineered for longevity, operational clarity, and measurable impact across the Kingdom.
-            </h2>
-            <div class="statement-body-grid">
-              <p data-i18n="about_p1">
-                Mirno Venture Company develops, acquires, and operates focused businesses across vital pillars of Saudi Arabia's real economy — from accredited higher training and official international testing to high-efficiency hospitality, specialty coffee, managed cloud infrastructure, and institutional workforce deployment.
+      <!-- 3. Editorial Statement & Numbers Strip -->
+      <section class="section section-white about-section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="statement-grid reveal">
+            <div class="statement-aside">
+              <p class="section-index">
+                <span class="index-num tabular">00</span>
+                <span class="index-slash" aria-hidden="true">/</span>
+                <span data-i18n="about_kicker">The Holding</span>
               </p>
-              <p data-i18n="about_p2">
-                Headquartered in Saudi Arabia under Commercial Registration 7051849649, we prioritize governance, repeatable unit economics, and execution speed over short-term trends. Every venture in our portfolio operates with dedicated leadership backed by shared group standards.
+              <p class="aside-note" data-i18n="about_aside">
+                Disciplined operators building durable institutions in the Kingdom's essential service sectors.
               </p>
             </div>
+
+            <div class="statement-main">
+              <h2 class="statement-heading" id="about-heading" data-i18n="about_headline">
+                We build businesses that work.
+              </h2>
+              <div class="statement-body-grid">
+                <p data-i18n="about_p1">
+                  From accredited education and official testing to hospitality, technology, and infrastructure, Mirno
+                  Venture Company turns everyday demand across Saudi Arabia into durable, well-run companies.
+                </p>
+                <p data-i18n="about_p2">
+                  Rooted in the Kingdom, we pair independent venture leadership with unified group standards—choosing
+                  steady fundamentals over fleeting hype.
+                </p>
+              </div>
+            </div>
           </div>
+
+          <!-- Operating Metrics Strip -->
+          <dl class="metrics-strip reveal" aria-label="Operating metrics" data-i18n-aria-label="metrics_aria">
+            <div class="metric-cell">
+              <dt class="metric-label" data-i18n="metric_sectors_label">Active Sectors</dt>
+              <dd class="metric-value tabular">04</dd>
+              <p class="metric-sub" data-i18n="metric_sectors_sub">Core economic verticals</p>
+            </div>
+            <div class="metric-cell">
+              <dt class="metric-label" data-i18n="metric_cities_label">Cities Operated</dt>
+              <dd class="metric-value tabular">03</dd>
+              <p class="metric-sub" data-i18n="metric_cities_sub">Riyadh · Abha · Khamis Mushait</p>
+            </div>
+            <div class="metric-cell">
+              <dt class="metric-label" data-i18n="metric_ventures_label">Core Businesses</dt>
+              <dd class="metric-value tabular">04</dd>
+              <p class="metric-sub" data-i18n="metric_ventures_sub">Operating companies &amp; divisions</p>
+            </div>
+          </dl>
         </div>
+      </section>
 
-        <!-- Operating Metrics Strip -->
-        <dl class="metrics-strip reveal" aria-label="Operating metrics" data-i18n-aria-label="metrics_aria">
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metric_sectors_label">Active Sectors</dt>
-            <dd class="metric-value tabular">05</dd>
-            <p class="metric-sub" data-i18n="metric_sectors_sub">Core economic verticals</p>
-          </div>
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metric_cities_label">Cities Operated</dt>
-            <dd class="metric-value tabular">03</dd>
-            <p class="metric-sub" data-i18n="metric_cities_sub">Riyadh · Abha · Khamis Mushait</p>
-          </div>
-          <div class="metric-cell">
-            <dt class="metric-label" data-i18n="metric_ventures_label">Dedicated Ventures</dt>
-            <dd class="metric-value tabular">05+</dd>
-            <p class="metric-sub" data-i18n="metric_ventures_sub">Operating companies &amp; platforms</p>
-          </div>
-          <div class="metric-cell metric-cell-cr">
-            <dt class="metric-label" data-i18n="metric_cr_label">CR National Number</dt>
-            <dd class="metric-value metric-value-cr tabular">7051849649</dd>
-            <p class="metric-sub" data-i18n="metric_cr_sub">Kingdom of Saudi Arabia</p>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- 4. Flagship Ventures / Sectors (Core Section — Alabaster Architectural Grid) -->
-    <section class="section section-alabaster ventures-section" id="ventures" aria-labelledby="ventures-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-header-left">
-            <p class="section-index">
-              <span class="index-num tabular">01—05</span>
-              <span class="index-slash" aria-hidden="true">/</span>
-              <span data-i18n="ventures_kicker">Portfolio</span>
+      <!-- 4. Flagship Ventures / Sectors (Core Section — Alabaster Architectural Grid) -->
+      <section class="section section-alabaster ventures-section" id="ventures" aria-labelledby="ventures-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-header-left">
+              <p class="section-index">
+                <span class="index-num tabular">01—04</span>
+                <span class="index-slash" aria-hidden="true">/</span>
+                <span data-i18n="ventures_kicker">Portfolio</span>
+              </p>
+              <h2 class="section-title" id="ventures-heading" data-i18n="ventures_title">
+                Flagship Ventures
+              </h2>
+            </div>
+            <p class="section-lead" data-i18n="ventures_lead">
+              Four core operating businesses built for Saudi Arabia's institutional and consumer markets.
             </p>
-            <h2 class="section-title" id="ventures-heading" data-i18n="ventures_title">
-              Flagship Ventures
-            </h2>
           </div>
-          <p class="section-lead" data-i18n="ventures_lead">
-            Five essential operating verticals built for Saudi Arabia's institutional and consumer markets.
-          </p>
+
+          <ol class="ventures-list" role="list">
+            <!-- 01 Educational Services -->
+            <li class="venture-row reveal" data-venture="education">
+              <div class="venture-row-inner">
+                <div class="venture-index tabular" aria-hidden="true">01</div>
+
+                <div class="venture-body">
+                  <div class="venture-meta">
+                    <span class="venture-sector" data-i18n="v1_sector">Educational Services</span>
+                    <span class="venture-domain" dir="ltr">venture.edu.sa</span>
+                  </div>
+                  <h3 class="venture-name" data-i18n="v1_name">EduVenture</h3>
+                  <p class="venture-desc" data-i18n="v1_desc">
+                    TVTC-licensed higher training institute and official examination center delivering IELTS, Aptis, and
+                    professional testing in Saudi Arabia.
+                  </p>
+                </div>
+
+                <div class="venture-preview" aria-hidden="true">
+                  <img src="assets/venture-education.jpg" alt="" width="640" height="400" loading="lazy">
+                </div>
+
+                <div class="venture-action">
+                  <button type="button" class="venture-link" data-open-venture="education">
+                    <span data-i18n="view_venture">View Venture</span>
+                    <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <!-- 02 IT Solutions -->
+            <li class="venture-row reveal" data-venture="tech">
+              <div class="venture-row-inner">
+                <div class="venture-index tabular" aria-hidden="true">02</div>
+
+                <div class="venture-body">
+                  <div class="venture-meta">
+                    <span class="venture-sector" data-i18n="v2_sector">IT Solutions</span>
+                    <span class="venture-domain" dir="ltr">mirno.tech</span>
+                  </div>
+                  <h3 class="venture-name" data-i18n="v2_name">Mirno Tech</h3>
+                  <p class="venture-desc" data-i18n="v2_desc">
+                    Managed digital infrastructure, custom software engineering, cloud operations, and business
+                    automation platforms.
+                  </p>
+                </div>
+
+                <div class="venture-preview" aria-hidden="true">
+                  <img src="assets/venture-tech.jpg" alt="" width="640" height="400" loading="lazy">
+                </div>
+
+                <div class="venture-action">
+                  <button type="button" class="venture-link" data-open-venture="tech">
+                    <span data-i18n="view_venture">View Venture</span>
+                    <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <!-- 03 Restaurants & Coffee Shops -->
+            <li class="venture-row reveal" data-venture="food">
+              <div class="venture-row-inner">
+                <div class="venture-index tabular" aria-hidden="true">03</div>
+
+                <div class="venture-body">
+                  <div class="venture-meta">
+                    <span class="venture-sector" data-i18n="v3_sector">Restaurants &amp; Coffee Shops</span>
+                  </div>
+                  <h3 class="venture-name" data-i18n="v3_name">Venture Food</h3>
+                  <p class="venture-desc" data-i18n="v3_desc">
+                    Quick-service dining, specialty coffee shops, and modern beverage concepts built for operational
+                    efficiency across the Kingdom.
+                  </p>
+                </div>
+
+                <div class="venture-preview" aria-hidden="true">
+                  <img src="assets/venture-food.jpg" alt="" width="640" height="400" loading="lazy">
+                </div>
+
+                <div class="venture-action">
+                  <button type="button" class="venture-link" data-open-venture="food">
+                    <span data-i18n="view_venture">View Venture</span>
+                    <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <!-- 04 Infrastructure Development -->
+            <li class="venture-row reveal" data-venture="infrastructure">
+              <div class="venture-row-inner">
+                <div class="venture-index tabular" aria-hidden="true">04</div>
+
+                <div class="venture-body">
+                  <div class="venture-meta">
+                    <span class="venture-sector" data-i18n="v4_sector">Construction, Engineering &amp; Facilities</span>
+                  </div>
+                  <h3 class="venture-name" data-i18n="v4_name">Infrastructure Development</h3>
+                  <p class="venture-desc" data-i18n="v4_desc">
+                    Construction &amp; engineering, maintenance, plumbing, demolition, cleaning, HVAC systems, elevator
+                    works, and aluminum &amp; glass works.
+                  </p>
+                </div>
+
+                <div class="venture-preview" aria-hidden="true">
+                  <img src="assets/venture-infrastructure.jpg" alt="" width="640" height="400" loading="lazy">
+                </div>
+
+                <div class="venture-action">
+                  <button type="button" class="venture-link" data-open-venture="infrastructure">
+                    <span data-i18n="view_venture">View Venture</span>
+                    <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+          </ol>
         </div>
+      </section>
 
-        <ol class="ventures-list" role="list">
-          <!-- 01 Education & Assessment -->
-          <li class="venture-row reveal" data-venture="education">
-            <div class="venture-row-inner">
-              <div class="venture-index tabular" aria-hidden="true">01</div>
-
-              <div class="venture-body">
-                <div class="venture-meta">
-                  <span class="venture-sector" data-i18n="v1_sector">Education &amp; Assessment</span>
-                  <span class="venture-domain" dir="ltr">venture.edu.sa</span>
-                </div>
-                <h3 class="venture-name" data-i18n="v1_name">EduVenture</h3>
-                <p class="venture-desc" data-i18n="v1_desc">
-                  TVTC-licensed higher training institute and official examination center delivering IELTS, Aptis, and professional testing in Saudi Arabia.
-                </p>
-              </div>
-
-              <div class="venture-preview" aria-hidden="true">
-                <img src="assets/venture-education.jpg" alt="" width="640" height="400" loading="lazy">
-              </div>
-
-              <div class="venture-action">
-                <button type="button" class="venture-link" data-open-venture="education">
-                  <span data-i18n="view_venture">View Venture</span>
-                  <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-                  </svg>
-                </button>
-              </div>
+      <!-- 5. Updates & Milestones Feed (Pure White) -->
+      <section class="section section-white updates-section" id="updates" aria-labelledby="updates-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-header-left">
+              <p class="section-index">
+                <span class="index-num tabular">05</span>
+                <span class="index-slash" aria-hidden="true">/</span>
+                <span data-i18n="updates_kicker">Newsroom</span>
+              </p>
+              <h2 class="section-title" id="updates-heading" data-i18n="updates_title">
+                Updates &amp; Milestones
+              </h2>
             </div>
-          </li>
+            <p class="section-lead" data-i18n="updates_lead">
+              Dispatches, accreditations, and operational progress across our group companies.
+            </p>
+          </div>
 
-          <!-- 02 Food & Hospitality -->
-          <li class="venture-row reveal" data-venture="food">
-            <div class="venture-row-inner">
-              <div class="venture-index tabular" aria-hidden="true">02</div>
-
-              <div class="venture-body">
-                <div class="venture-meta">
-                  <span class="venture-sector" data-i18n="v2_sector">Food &amp; Hospitality</span>
-                </div>
-                <h3 class="venture-name" data-i18n="v2_name">Venture Food</h3>
-                <p class="venture-desc" data-i18n="v2_desc">
-                  Quick-service dining and beverage concepts built for operational efficiency in Abha and expanding across the Kingdom.
-                </p>
+          <div class="updates-grid">
+            <article class="update-card reveal">
+              <div class="update-meta">
+                <time datetime="2026-12-12" class="update-date tabular" data-i18n="u1_date">12 Dec 2026</time>
+                <span class="update-tag" data-i18n="u1_tag">Education</span>
               </div>
+              <h3 class="update-headline" data-i18n="u1_title">
+                EduVenture expands official computer-delivered testing capacity in the Southern Region
+              </h3>
+              <p class="update-excerpt" data-i18n="u1_excerpt">
+                Additional accredited seating and proctored workstations launched to support rising IELTS, Aptis, and
+                professional certification demand.
+              </p>
+              <button type="button" class="text-link update-read" data-open-update="u1">
+                <span data-i18n="read_more">Read More</span>
+                <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </button>
+            </article>
 
-              <div class="venture-preview" aria-hidden="true">
-                <img src="assets/venture-food.jpg" alt="" width="640" height="400" loading="lazy">
+            <article class="update-card reveal">
+              <div class="update-meta">
+                <time datetime="2026-10-28" class="update-date tabular" data-i18n="u2_date">28 Oct 2026</time>
+                <span class="update-tag" data-i18n="u2_tag">IT Solutions</span>
               </div>
+              <h3 class="update-headline" data-i18n="u2_title">
+                Mirno Tech rolls out upgraded cloud solutions and enterprise digital platforms
+              </h3>
+              <p class="update-excerpt" data-i18n="u2_excerpt">
+                Partnering with HostZo infrastructure, mirno.tech delivers reliable managed hosting, custom web systems,
+                and operational software across Saudi Arabia.
+              </p>
+              <button type="button" class="text-link update-read" data-open-update="u2">
+                <span data-i18n="read_more">Read More</span>
+                <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </button>
+            </article>
 
-              <div class="venture-action">
-                <button type="button" class="venture-link" data-open-venture="food">
-                  <span data-i18n="view_venture">View Venture</span>
-                  <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-                  </svg>
-                </button>
+            <article class="update-card reveal">
+              <div class="update-meta">
+                <time datetime="2026-09-14" class="update-date tabular" data-i18n="u3_date">14 Sep 2026</time>
+                <span class="update-tag" data-i18n="u3_tag">Infrastructure</span>
               </div>
-            </div>
-          </li>
+              <h3 class="update-headline" data-i18n="u3_title">
+                Mirno Venture expands engineering, HVAC, elevator, and facade works division
+              </h3>
+              <p class="update-excerpt" data-i18n="u3_excerpt">
+                Integrated construction, maintenance, plumbing, demolition, cleaning, and aluminum &amp; glass services
+                supporting commercial developments alongside Saad Properties.
+              </p>
+              <button type="button" class="text-link update-read" data-open-update="u3">
+                <span data-i18n="read_more">Read More</span>
+                <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
 
-          <!-- 03 Specialty Coffee -->
-          <li class="venture-row reveal" data-venture="coffee">
-            <div class="venture-row-inner">
-              <div class="venture-index tabular" aria-hidden="true">03</div>
-
-              <div class="venture-body">
-                <div class="venture-meta">
-                  <span class="venture-sector" data-i18n="v3_sector">Specialty Coffee</span>
-                </div>
-                <h3 class="venture-name" data-i18n="v3_name">Venture Cafe &amp; Qahwa</h3>
-                <p class="venture-desc" data-i18n="v3_desc">
-                  Craft coffee concepts, pour-over bars, and specialty bean and equipment operations.
-                </p>
-              </div>
-
-              <div class="venture-preview" aria-hidden="true">
-                <img src="assets/venture-coffee.jpg" alt="" width="640" height="400" loading="lazy">
-              </div>
-
-              <div class="venture-action">
-                <button type="button" class="venture-link" data-open-venture="coffee">
-                  <span data-i18n="view_venture">View Venture</span>
-                  <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </li>
-
-          <!-- 04 Technology & Cloud Infrastructure -->
-          <li class="venture-row reveal" data-venture="tech">
-            <div class="venture-row-inner">
-              <div class="venture-index tabular" aria-hidden="true">04</div>
-
-              <div class="venture-body">
-                <div class="venture-meta">
-                  <span class="venture-sector" data-i18n="v4_sector">Technology &amp; Cloud Infrastructure</span>
-                  <span class="venture-domain" dir="ltr">hostzo.com</span>
-                </div>
-                <h3 class="venture-name" data-i18n="v4_name">HostZo &amp; SaaS</h3>
-                <p class="venture-desc" data-i18n="v4_desc">
-                  Managed web hosting, digital infrastructure, and vertical software platforms including MirnoQR.
-                </p>
-              </div>
-
-              <div class="venture-preview" aria-hidden="true">
-                <img src="assets/venture-tech.jpg" alt="" width="640" height="400" loading="lazy">
-              </div>
-
-              <div class="venture-action">
-                <button type="button" class="venture-link" data-open-venture="tech">
-                  <span data-i18n="view_venture">View Venture</span>
-                  <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </li>
-
-          <!-- 05 Manpower & Workforce Solutions -->
-          <li class="venture-row reveal" data-venture="workforce">
-            <div class="venture-row-inner">
-              <div class="venture-index tabular" aria-hidden="true">05</div>
-
-              <div class="venture-body">
-                <div class="venture-meta">
-                  <span class="venture-sector" data-i18n="v5_sector">Manpower &amp; Workforce Solutions</span>
-                </div>
-                <h3 class="venture-name" data-i18n="v5_name">Mirno Workforce</h3>
-                <p class="venture-desc" data-i18n="v5_desc">
-                  Reliable staffing, operational personnel, and B2B workforce deployment across Saudi Arabia.
-                </p>
-              </div>
-
-              <div class="venture-preview" aria-hidden="true">
-                <img src="assets/venture-workforce.jpg" alt="" width="640" height="400" loading="lazy">
-              </div>
-
-              <div class="venture-action">
-                <button type="button" class="venture-link" data-open-venture="workforce">
-                  <span data-i18n="view_venture">View Venture</span>
-                  <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 5. Updates & Milestones Feed (Pure White) -->
-    <section class="section section-white updates-section" id="updates" aria-labelledby="updates-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-header-left">
+      <!-- 6. Partners & Institutions Marquee -->
+      <section class="section-marquee" id="partners" aria-labelledby="partners-heading">
+        <div class="container marquee-header">
+          <div class="marquee-title-group">
             <p class="section-index">
               <span class="index-num tabular">06</span>
               <span class="index-slash" aria-hidden="true">/</span>
-              <span data-i18n="updates_kicker">Newsroom</span>
+              <span id="partners-heading" data-i18n="partners_title">Our Partners</span>
             </p>
-            <h2 class="section-title" id="updates-heading" data-i18n="updates_title">
-              Updates &amp; Milestones
+            <p class="marquee-sub" data-i18n="partners_sub">
+              Trusted assessment, technology, and real estate partners across our operating ecosystem.
+            </p>
+          </div>
+
+          <button type="button" class="marquee-control" id="marquee-toggle" aria-controls="marquee-track">
+            <span class="marquee-control-dot" aria-hidden="true"></span>
+            <span data-i18n="marquee_pause">Pause</span>
+          </button>
+        </div>
+
+        <div class="container marquee-frame">
+          <div class="marquee-viewport" id="marquee-viewport" dir="ltr">
+            <div class="marquee-track" id="marquee-track">
+              <ul class="marquee-group" role="list">
+                <li class="partner-item"><span class="partner-mark">IELTS</span><span class="partner-caption">Official
+                    Assessment Delivery</span></li>
+                <li class="partner-item"><span class="partner-mark">BRITISH COUNCIL</span><span
+                    class="partner-caption">International Testing &amp; English</span></li>
+                <li class="partner-item"><span class="partner-mark">HOSTZO</span><span class="partner-caption">Cloud
+                    &amp; Hosting Partner</span></li>
+                <li class="partner-item"><span class="partner-mark">SAAD PROPERTIES</span><span
+                    class="partner-caption">Real Estate &amp; Development</span></li>
+                <li class="partner-item"><span class="partner-mark">IELTS</span><span class="partner-caption">Official
+                    Assessment Delivery</span></li>
+                <li class="partner-item"><span class="partner-mark">BRITISH COUNCIL</span><span
+                    class="partner-caption">International Testing &amp; English</span></li>
+                <li class="partner-item"><span class="partner-mark">HOSTZO</span><span class="partner-caption">Cloud
+                    &amp; Hosting Partner</span></li>
+                <li class="partner-item"><span class="partner-mark">SAAD PROPERTIES</span><span
+                    class="partner-caption">Real Estate &amp; Development</span></li>
+              </ul>
+              <ul class="marquee-group" role="list" aria-hidden="true">
+                <li class="partner-item"><span class="partner-mark">IELTS</span><span class="partner-caption">Official
+                    Assessment Delivery</span></li>
+                <li class="partner-item"><span class="partner-mark">BRITISH COUNCIL</span><span
+                    class="partner-caption">International Testing &amp; English</span></li>
+                <li class="partner-item"><span class="partner-mark">HOSTZO</span><span class="partner-caption">Cloud
+                    &amp; Hosting Partner</span></li>
+                <li class="partner-item"><span class="partner-mark">SAAD PROPERTIES</span><span
+                    class="partner-caption">Real Estate &amp; Development</span></li>
+                <li class="partner-item"><span class="partner-mark">IELTS</span><span class="partner-caption">Official
+                    Assessment Delivery</span></li>
+                <li class="partner-item"><span class="partner-mark">BRITISH COUNCIL</span><span
+                    class="partner-caption">International Testing &amp; English</span></li>
+                <li class="partner-item"><span class="partner-mark">HOSTZO</span><span class="partner-caption">Cloud
+                    &amp; Hosting Partner</span></li>
+                <li class="partner-item"><span class="partner-mark">SAAD PROPERTIES</span><span
+                    class="partner-caption">Real Estate &amp; Development</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Executive Footer (Matte Obsidian) -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <!-- Partnership Callout Band -->
+        <div class="footer-cta-band reveal">
+          <div>
+            <p class="section-index">
+              <span class="index-num tabular">07</span>
+              <span class="index-slash" aria-hidden="true">/</span>
+              <span data-i18n="footer_kicker">Inquiries &amp; Mandates</span>
+            </p>
+            <h2 class="footer-cta-heading" data-i18n="footer_cta_title">
+              Partner with a disciplined operator in Saudi Arabia.
             </h2>
           </div>
-          <p class="section-lead" data-i18n="updates_lead">
-            Dispatches, accreditations, and operational progress across our group companies.
-          </p>
-        </div>
-
-        <div class="updates-grid">
-          <article class="update-card reveal">
-            <div class="update-meta">
-              <time datetime="2026-12-12" class="update-date tabular" data-i18n="u1_date">12 Dec 2026</time>
-              <span class="update-tag" data-i18n="u1_tag">Education</span>
-            </div>
-            <h3 class="update-headline" data-i18n="u1_title">
-              EduVenture expands official computer-delivered testing capacity in the Southern Region
-            </h3>
-            <p class="update-excerpt" data-i18n="u1_excerpt">
-              Additional accredited seating and proctored workstations launched to support rising IELTS, Aptis, and professional certification demand.
-            </p>
-            <button type="button" class="text-link update-read" data-open-update="u1">
-              <span data-i18n="read_more">Read More</span>
-              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-              </svg>
-            </button>
-          </article>
-
-          <article class="update-card reveal">
-            <div class="update-meta">
-              <time datetime="2026-10-28" class="update-date tabular" data-i18n="u2_date">28 Oct 2026</time>
-              <span class="update-tag" data-i18n="u2_tag">Infrastructure</span>
-            </div>
-            <h3 class="update-headline" data-i18n="u2_title">
-              HostZo introduces upgraded managed infrastructure and MirnoQR hospitality suite
-            </h3>
-            <p class="update-excerpt" data-i18n="u2_excerpt">
-              Low-latency cloud hosting stacks paired with QR-native ordering, digital menus, and branch analytics for multi-site F&amp;B operators.
-            </p>
-            <button type="button" class="text-link update-read" data-open-update="u2">
-              <span data-i18n="read_more">Read More</span>
-              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-              </svg>
-            </button>
-          </article>
-
-          <article class="update-card reveal">
-            <div class="update-meta">
-              <time datetime="2026-09-14" class="update-date tabular" data-i18n="u3_date">14 Sep 2026</time>
-              <span class="update-tag" data-i18n="u3_tag">Expansion</span>
-            </div>
-            <h3 class="update-headline" data-i18n="u3_title">
-              Mirno Venture consolidates hospitality, coffee, and workforce operations under unified governance
-            </h3>
-            <p class="update-excerpt" data-i18n="u3_excerpt">
-              Shared procurement, compliance, and B2B staffing standards strengthen operational readiness across Riyadh, Abha, and Khamis Mushait.
-            </p>
-            <button type="button" class="text-link update-read" data-open-update="u3">
-              <span data-i18n="read_more">Read More</span>
-              <svg class="icon-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-              </svg>
-            </button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Partners & Institutions Marquee -->
-    <section class="section-marquee" id="partners" aria-labelledby="partners-heading">
-      <div class="container marquee-header">
-        <div class="marquee-title-group">
-          <p class="section-index">
-            <span class="index-num tabular">07</span>
-            <span class="index-slash" aria-hidden="true">/</span>
-            <span id="partners-heading" data-i18n="partners_title">Partners &amp; Institutions</span>
-          </p>
-          <p class="marquee-sub" data-i18n="partners_sub">
-            Institutional bodies, assessment networks, and group platforms across our operating ecosystem.
-          </p>
-        </div>
-
-        <button
-          type="button"
-          class="marquee-control"
-          id="marquee-toggle"
-          aria-controls="marquee-track"
-        >
-          <span class="marquee-control-dot" aria-hidden="true"></span>
-          <span data-i18n="marquee_pause">Pause</span>
-        </button>
-      </div>
-
-      <div class="marquee-viewport" id="marquee-viewport" dir="ltr">
-        <div class="marquee-track" id="marquee-track">
-          <ul class="marquee-group" role="list">
-            <li class="partner-item"><span class="partner-mark">TVTC</span><span class="partner-caption">Technical &amp; Vocational Training</span></li>
-            <li class="partner-item"><span class="partner-mark">IELTS</span><span class="partner-caption">Official Assessment Delivery</span></li>
-            <li class="partner-item"><span class="partner-mark">APTIS</span><span class="partner-caption">English Proficiency Testing</span></li>
-            <li class="partner-item"><span class="partner-mark">EDUVENTURE</span><span class="partner-caption">venture.edu.sa</span></li>
-            <li class="partner-item"><span class="partner-mark">HOSTZO</span><span class="partner-caption">Cloud Infrastructure</span></li>
-            <li class="partner-item"><span class="partner-mark">MIRNOQR</span><span class="partner-caption">Hospitality SaaS</span></li>
-            <li class="partner-item"><span class="partner-mark">VENTURE FOOD</span><span class="partner-caption">QSR Operations</span></li>
-            <li class="partner-item"><span class="partner-mark">VENTURE QAHWA</span><span class="partner-caption">Specialty Coffee</span></li>
-          </ul>
-          <ul class="marquee-group" role="list" aria-hidden="true">
-            <li class="partner-item"><span class="partner-mark">TVTC</span><span class="partner-caption">Technical &amp; Vocational Training</span></li>
-            <li class="partner-item"><span class="partner-mark">IELTS</span><span class="partner-caption">Official Assessment Delivery</span></li>
-            <li class="partner-item"><span class="partner-mark">APTIS</span><span class="partner-caption">English Proficiency Testing</span></li>
-            <li class="partner-item"><span class="partner-mark">EDUVENTURE</span><span class="partner-caption">venture.edu.sa</span></li>
-            <li class="partner-item"><span class="partner-mark">HOSTZO</span><span class="partner-caption">Cloud Infrastructure</span></li>
-            <li class="partner-item"><span class="partner-mark">MIRNOQR</span><span class="partner-caption">Hospitality SaaS</span></li>
-            <li class="partner-item"><span class="partner-mark">VENTURE FOOD</span><span class="partner-caption">QSR Operations</span></li>
-            <li class="partner-item"><span class="partner-mark">VENTURE QAHWA</span><span class="partner-caption">Specialty Coffee</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 7. Executive Footer (Matte Obsidian) -->
-  <footer class="site-footer" id="contact">
-    <div class="container">
-      <!-- Partnership Callout Band -->
-      <div class="footer-cta-band reveal">
-        <div>
-          <p class="section-index">
-            <span class="index-num tabular">08</span>
-            <span class="index-slash" aria-hidden="true">/</span>
-            <span data-i18n="footer_kicker">Inquiries &amp; Mandates</span>
-          </p>
-          <h2 class="footer-cta-heading" data-i18n="footer_cta_title">
-            Partner with a disciplined operator in Saudi Arabia.
-          </h2>
-        </div>
-        <button type="button" class="btn btn-primary btn-lg" data-open-inquiry>
-          <span data-i18n="footer_cta_button">Initiate Inquiry</span>
-          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
-      </div>
-
-      <!-- Oversized Wordmark -->
-      <div class="footer-wordmark-wrap" aria-hidden="true">
-        <span class="footer-wordmark">MIRNO<span class="brand-dot">.</span></span>
-      </div>
-
-      <!-- Structured Footer Grid -->
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h3 class="footer-col-title" data-i18n="footer_hq_title">Corporate Registry</h3>
-          <p class="footer-text" data-i18n="footer_company_full">Mirno Venture Company</p>
-          <p class="footer-meta tabular">
-            <span data-i18n="cr_full_label">CR National Number</span>: 7051849649
-          </p>
-          <p class="footer-text footer-cities">
-            <span data-i18n="footer_cities_line1">Riyadh · Abha · Khamis Mushait</span><br>
-            <span data-i18n="footer_cities_line2">Kingdom of Saudi Arabia</span>
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-col-title" data-i18n="footer_sectors_title">Sectors</h3>
-          <ul class="footer-links" role="list">
-            <li><button type="button" class="footer-link" data-open-venture="education" data-i18n="v1_name">EduVenture</button></li>
-            <li><button type="button" class="footer-link" data-open-venture="food" data-i18n="v2_name">Venture Food</button></li>
-            <li><button type="button" class="footer-link" data-open-venture="coffee" data-i18n="v3_name">Venture Cafe &amp; Qahwa</button></li>
-            <li><button type="button" class="footer-link" data-open-venture="tech" data-i18n="v4_name">HostZo &amp; SaaS</button></li>
-            <li><button type="button" class="footer-link" data-open-venture="workforce" data-i18n="v5_name">Mirno Workforce</button></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-col-title" data-i18n="footer_direct_title">Direct Channels</h3>
-          <ul class="footer-links" role="list">
-            <li>
-              <a class="footer-link" href="mailto:hello@mirno.sa" dir="ltr">hello@mirno.sa</a>
-            </li>
-            <li>
-              <a class="footer-link" href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="footer_whatsapp">WhatsApp Business</span>
-                <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25"/>
-                </svg>
-              </a>
-            </li>
-            <li>
-              <a class="footer-link" href="https://venture.edu.sa" target="_blank" rel="noopener noreferrer" dir="ltr">
-                venture.edu.sa
-                <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25"/>
-                </svg>
-              </a>
-            </li>
-            <li>
-              <a class="footer-link" href="https://hostzo.com" target="_blank" rel="noopener noreferrer" dir="ltr">
-                hostzo.com
-                <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25"/>
-                </svg>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-col-title" data-i18n="footer_language_title">Language &amp; Legal</h3>
-          <button type="button" class="lang-toggle footer-lang-toggle" data-lang-switch>
-            <span class="lang-option is-active" data-lang-label="en">EN</span>
-            <span class="lang-sep" aria-hidden="true">|</span>
-            <span class="lang-option" data-lang-label="ar" lang="ar">العربية</span>
-          </button>
-          <p class="footer-legal-note">
-            <button type="button" class="footer-link footer-pdpl-link" id="open-pdpl" data-i18n="footer_pdpl">
-              Saudi PDPL Privacy Notice
-            </button>
-          </p>
-        </div>
-      </div>
-
-      <!-- Bottom Copyright Rail -->
-      <div class="footer-bottom">
-        <p class="footer-copy" data-i18n="footer_copyright">© 2027 Mirno Venture Company. All rights reserved.</p>
-        <p class="footer-domain" dir="ltr">mirno.sa</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Contact / Partnership Inquiry Modal -->
-  <dialog class="modal-dialog" id="inquiry-modal" closedby="any" aria-labelledby="inquiry-title">
-    <div class="modal-shell">
-      <div class="modal-header">
-        <div>
-          <p class="section-index">
-            <span class="index-num tabular">MIRNO</span>
-            <span class="index-slash" aria-hidden="true">/</span>
-            <span data-i18n="modal_kicker">Partnership Desk</span>
-          </p>
-          <h2 class="modal-title" id="inquiry-title" data-i18n="modal_title">Partner With Us</h2>
-        </div>
-        <button type="button" class="modal-close" data-close-modal aria-label="Close modal" data-i18n-aria-label="modal_close_aria">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
-      </div>
-
-      <form class="inquiry-form" id="inquiry-form" novalidate>
-        <div class="form-row">
-          <div class="form-field">
-            <label for="inq-name"><span data-i18n="form_name_label">Full Name</span> <span aria-hidden="true">*</span></label>
-            <input
-              type="text"
-              id="inq-name"
-              name="fullName"
-              required
-              minlength="2"
-              autocomplete="name"
-              enterkeyhint="next"
-              data-error="err-name"
-              autofocus
-            >
-            <p class="field-error" id="err-name" data-i18n="err_name">Please enter your full name.</p>
-          </div>
-
-          <div class="form-field">
-            <label for="inq-org" data-i18n="form_org_label">Organization / Company</label>
-            <input
-              type="text"
-              id="inq-org"
-              name="organization"
-              autocomplete="organization"
-              enterkeyhint="next"
-            >
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="form-field">
-            <label for="inq-email"><span data-i18n="form_email_label">Work Email</span> <span aria-hidden="true">*</span></label>
-            <span class="field-hint" id="email-hint" data-i18n="form_email_hint">Format: name@company.sa</span>
-            <input
-              type="email"
-              id="inq-email"
-              name="email"
-              required
-              autocomplete="email"
-              autocorrect="off"
-              autocapitalize="none"
-              spellcheck="false"
-              enterkeyhint="next"
-              aria-describedby="email-hint"
-              data-error="err-email"
-            >
-            <p class="field-error" id="err-email" data-i18n="err_email">Enter a valid email address in the format name@company.sa.</p>
-          </div>
-
-          <div class="form-field">
-            <label for="inq-phone" data-i18n="form_phone_label">Phone / WhatsApp</label>
-            <input
-              type="tel"
-              id="inq-phone"
-              name="phone"
-              autocomplete="tel"
-              dir="ltr"
-              placeholder="+966 5X XXX XXXX"
-              enterkeyhint="next"
-            >
-          </div>
-        </div>
-
-        <div class="form-field">
-          <label for="inq-sector"><span data-i18n="form_sector_label">Sector of Interest</span> <span aria-hidden="true">*</span></label>
-          <select id="inq-sector" name="sector" required data-error="err-sector">
-            <option value="" disabled selected data-i18n="sector_placeholder">Select a sector</option>
-            <option value="education" data-i18n="sector_education">Education &amp; Assessment (EduVenture)</option>
-            <option value="food-coffee" data-i18n="sector_food_coffee">Food &amp; Specialty Coffee</option>
-            <option value="it" data-i18n="sector_it">IT, Cloud Hosting &amp; SaaS (HostZo / MirnoQR)</option>
-            <option value="manpower" data-i18n="sector_manpower">Manpower &amp; Workforce Solutions</option>
-            <option value="jv" data-i18n="sector_jv">Joint Ventures &amp; General Inquiries</option>
-          </select>
-          <p class="field-error" id="err-sector" data-i18n="err_sector">Please choose the sector most relevant to your inquiry.</p>
-        </div>
-
-        <div class="form-field">
-          <label for="inq-message"><span data-i18n="form_message_label">Brief Summary</span> <span aria-hidden="true">*</span></label>
-          <textarea
-            id="inq-message"
-            name="message"
-            rows="4"
-            required
-            minlength="12"
-            data-error="err-message"
-          ></textarea>
-          <p class="field-error" id="err-message" data-i18n="err_message">Please share a brief overview (at least 12 characters).</p>
-        </div>
-
-        <p class="form-pdpl-note" data-i18n="form_pdpl_note">
-          Submitted details are handled solely to respond to your inquiry in accordance with the Saudi Personal Data Protection Law (PDPL).
-        </p>
-
-        <div class="form-actions">
-          <button type="submit" class="btn btn-primary">
-            <span data-i18n="form_submit">Submit Inquiry</span>
+          <button type="button" class="btn btn-primary btn-lg" data-open-inquiry>
+            <span data-i18n="footer_cta_button">Initiate Inquiry</span>
             <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
             </svg>
           </button>
-          <button type="button" class="btn btn-outline-dark" data-close-modal data-i18n="form_cancel">Cancel</button>
         </div>
-      </form>
 
-      <div class="inquiry-confirmation" id="inquiry-confirmation" hidden>
-        <div class="confirmation-mark" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M5 12.5L9.5 17L19 7.5" stroke="currentColor" stroke-width="1.8"/>
-          </svg>
+        <!-- Oversized Wordmark -->
+        <div class="footer-wordmark-wrap" aria-hidden="true">
+          <span class="footer-wordmark">MIRNO<span class="brand-dot">.</span></span>
         </div>
-        <h3 class="confirmation-title" data-i18n="confirm_title">Inquiry Received</h3>
-        <p class="confirmation-body" data-i18n="confirm_body">
-          Thank you for reaching out to Mirno Venture Company. Our partnerships team will review your message and respond promptly.
-        </p>
-        <p class="confirmation-ref">
-          <span data-i18n="confirm_ref_label">Reference</span>:
-          <strong class="tabular" id="confirm-ref-code">MV-2027-000</strong>
-        </p>
-        <button type="button" class="btn btn-primary" data-close-modal data-i18n="confirm_done">Return to Site</button>
-      </div>
-    </div>
-  </dialog>
 
-  <!-- Venture Detail Modal -->
-  <dialog class="modal-dialog modal-venture" id="venture-modal" closedby="any" aria-labelledby="venture-modal-title">
-    <div class="modal-shell">
-      <div class="modal-header">
-        <div>
-          <p class="section-index">
-            <span class="index-num tabular" id="vm-index">01</span>
-            <span class="index-slash" aria-hidden="true">/</span>
-            <span id="vm-sector">Education &amp; Assessment</span>
-          </p>
-          <h2 class="modal-title" id="venture-modal-title">EduVenture</h2>
-        </div>
-        <button type="button" class="modal-close" data-close-modal aria-label="Close modal" data-i18n-aria-label="modal_close_aria">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
-      </div>
-
-      <div class="vm-image-wrap">
-        <img id="vm-image" src="assets/venture-education.jpg" alt="" width="800" height="500">
-      </div>
-
-      <div class="vm-content">
-        <p class="vm-overview" id="vm-overview"></p>
-
-        <dl class="vm-specs">
-          <div>
-            <dt data-i18n="vm_label_focus">Core Focus</dt>
-            <dd id="vm-focus"></dd>
+        <!-- Structured Footer Grid -->
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3 class="footer-col-title" data-i18n="footer_hq_title">Presence</h3>
+            <p class="footer-text" data-i18n="footer_company_full">Mirno Venture Company</p>
+            <p class="footer-text footer-cities">
+              <span data-i18n="footer_cities_line1">Riyadh · Abha · Khamis Mushait</span><br>
+              <span data-i18n="footer_cities_line2">Kingdom of Saudi Arabia</span>
+            </p>
           </div>
-          <div>
-            <dt data-i18n="vm_label_footprint">Presence</dt>
-            <dd id="vm-footprint"></dd>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title" data-i18n="footer_sectors_title">Sectors</h3>
+            <ul class="footer-links" role="list">
+              <li><button type="button" class="footer-link" data-open-venture="education"
+                  data-i18n="v1_name">EduVenture</button></li>
+              <li><button type="button" class="footer-link" data-open-venture="tech" data-i18n="v2_name">Mirno
+                  Tech</button></li>
+              <li><button type="button" class="footer-link" data-open-venture="food" data-i18n="v3_name">Venture
+                  Food</button></li>
+              <li><button type="button" class="footer-link" data-open-venture="infrastructure"
+                  data-i18n="v4_name">Infrastructure Development</button></li>
+            </ul>
           </div>
-        </dl>
 
-        <ul class="vm-highlights" id="vm-highlights" role="list"></ul>
+          <div class="footer-col">
+            <h3 class="footer-col-title" data-i18n="footer_direct_title">Direct Channels</h3>
+            <ul class="footer-links" role="list">
+              <li>
+                <a class="footer-link" href="mailto:hello@mirno.sa" dir="ltr">hello@mirno.sa</a>
+              </li>
+              <li>
+                <a class="footer-link" href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="footer_whatsapp">WhatsApp Business</span>
+                  <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a class="footer-link" href="https://venture.edu.sa" target="_blank" rel="noopener noreferrer"
+                  dir="ltr">
+                  venture.edu.sa
+                  <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a class="footer-link" href="https://mirno.tech" target="_blank" rel="noopener noreferrer" dir="ltr">
+                  mirno.tech
+                  <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
 
-        <div class="vm-actions">
-          <button type="button" class="btn btn-primary" id="vm-inquire-btn">
-            <span data-i18n="vm_cta_inquire">Inquire About This Venture</span>
-            <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5"/>
+          <div class="footer-col">
+            <h3 class="footer-col-title" data-i18n="footer_language_title">Language &amp; Legal</h3>
+            <button type="button" class="lang-toggle footer-lang-toggle" data-lang-switch>
+              <span class="lang-option is-active" data-lang-label="en">EN</span>
+              <span class="lang-sep" aria-hidden="true">|</span>
+              <span class="lang-option" data-lang-label="ar" lang="ar">العربية</span>
+            </button>
+            <p class="footer-legal-note">
+              <a href="legal.html#privacy" class="footer-link footer-pdpl-link" data-i18n="link_privacy">
+                Privacy Policy
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Copyright Rail -->
+        <div class="footer-bottom">
+          <div class="footer-legal-row">
+            <p class="footer-copy">
+              <span data-i18n="footer_copyright">© 2027 Mirno Venture Company. All rights reserved.</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span class="tabular footer-cr-inline"><span data-i18n="cr_label">CR</span> 7051849649</span>
+            </p>
+            <nav class="footer-legal-links" aria-label="Legal links" data-i18n-aria-label="legal_links_aria">
+              <a href="legal.html#privacy" class="footer-legal-link" data-i18n="link_privacy">Privacy Policy</a>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <a href="legal.html#cookies" class="footer-legal-link" data-i18n="link_cookies">Cookie Policy</a>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <a href="legal.html#terms" class="footer-legal-link" data-i18n="link_terms">Terms of Use</a>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <button type="button" class="footer-legal-link" data-open-cookie-settings
+                data-i18n="link_cookie_settings">Cookie Settings</button>
+            </nav>
+          </div>
+          <p class="footer-domain" dir="ltr">mirno.sa</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Contact / Partnership Inquiry Modal -->
+    <dialog class="modal-dialog" id="inquiry-modal" closedby="any" aria-labelledby="inquiry-title">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <p class="section-index">
+              <span class="index-num tabular">MIRNO</span>
+              <span class="index-slash" aria-hidden="true">/</span>
+              <span data-i18n="modal_kicker">Partnership Desk</span>
+            </p>
+            <h2 class="modal-title" id="inquiry-title" data-i18n="modal_title">Partner With Us</h2>
+          </div>
+          <button type="button" class="modal-close" data-close-modal aria-label="Close modal"
+            data-i18n-aria-label="modal_close_aria">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5" />
             </svg>
           </button>
-          <a class="btn btn-outline-dark" id="vm-external-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
-            <span id="vm-external-label" dir="ltr">venture.edu.sa</span>
-            <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-              <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25"/>
+        </div>
+
+        <form class="inquiry-form" id="inquiry-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="inq-name"><span data-i18n="form_name_label">Full Name</span> <span
+                  aria-hidden="true">*</span></label>
+              <input type="text" id="inq-name" name="fullName" required minlength="2" autocomplete="name"
+                enterkeyhint="next" data-error="err-name" autofocus>
+              <p class="field-error" id="err-name" data-i18n="err_name">Please enter your full name.</p>
+            </div>
+
+            <div class="form-field">
+              <label for="inq-org" data-i18n="form_org_label">Organization / Company</label>
+              <input type="text" id="inq-org" name="organization" autocomplete="organization" enterkeyhint="next">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="inq-email"><span data-i18n="form_email_label">Work Email</span> <span
+                  aria-hidden="true">*</span></label>
+              <span class="field-hint" id="email-hint" data-i18n="form_email_hint">Format: name@company.sa</span>
+              <input type="email" id="inq-email" name="email" required autocomplete="email" autocorrect="off"
+                autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="email-hint"
+                data-error="err-email">
+              <p class="field-error" id="err-email" data-i18n="err_email">Enter a valid email address in the format
+                name@company.sa.</p>
+            </div>
+
+            <div class="form-field">
+              <label for="inq-phone" data-i18n="form_phone_label">Phone / WhatsApp</label>
+              <input type="tel" id="inq-phone" name="phone" autocomplete="tel" dir="ltr" placeholder="+966 5X XXX XXXX"
+                enterkeyhint="next">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="inq-sector"><span data-i18n="form_sector_label">Sector of Interest</span> <span
+                aria-hidden="true">*</span></label>
+            <select id="inq-sector" name="sector" required data-error="err-sector">
+              <option value="" disabled selected data-i18n="sector_placeholder">Select a sector</option>
+              <option value="education" data-i18n="sector_education">Educational Services (EduVenture)</option>
+              <option value="it" data-i18n="sector_it">IT Solutions (Mirno Tech)</option>
+              <option value="food" data-i18n="sector_food">Restaurants &amp; Coffee Shops (Venture Food)</option>
+              <option value="infrastructure" data-i18n="sector_infrastructure">Infrastructure Development &amp; Contracting</option>
+              <option value="jv" data-i18n="sector_jv">Joint Ventures &amp; General Inquiries</option>
+            </select>
+            <p class="field-error" id="err-sector" data-i18n="err_sector">Please choose the sector most relevant to your
+              inquiry.</p>
+          </div>
+
+          <div class="form-field">
+            <label for="inq-message"><span data-i18n="form_message_label">Brief Summary</span> <span
+                aria-hidden="true">*</span></label>
+            <textarea id="inq-message" name="message" rows="4" required minlength="12"
+              data-error="err-message"></textarea>
+            <p class="field-error" id="err-message" data-i18n="err_message">Please share a brief overview (at least 12
+              characters).</p>
+          </div>
+
+          <p class="form-pdpl-note" data-i18n="form_pdpl_note">
+            Submitted details are handled solely to respond to your inquiry in accordance with the Saudi Personal Data
+            Protection Law (PDPL).
+          </p>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              <span data-i18n="form_submit">Submit Inquiry</span>
+              <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+            <button type="button" class="btn btn-outline-dark" data-close-modal data-i18n="form_cancel">Cancel</button>
+          </div>
+        </form>
+
+        <div class="inquiry-confirmation" id="inquiry-confirmation" hidden>
+          <div class="confirmation-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12.5L9.5 17L19 7.5" stroke="currentColor" stroke-width="1.8" />
             </svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- Update Reader Drawer / Modal -->
-  <dialog class="modal-dialog modal-reader" id="update-modal" closedby="any" aria-labelledby="update-modal-title">
-    <div class="modal-shell">
-      <div class="modal-header">
-        <div>
-          <p class="section-index">
-            <span class="index-num" id="um-tag">Education</span>
-            <span class="index-slash" aria-hidden="true">/</span>
-            <span class="tabular" id="um-date">12 Dec 2026</span>
+          </div>
+          <h3 class="confirmation-title" data-i18n="confirm_title">Inquiry Received</h3>
+          <p class="confirmation-body" data-i18n="confirm_body">
+            Thank you for reaching out to Mirno Venture Company. Our partnerships team will review your message and
+            respond promptly.
           </p>
-          <h2 class="modal-title" id="update-modal-title">Update headline</h2>
-        </div>
-        <button type="button" class="modal-close" data-close-modal aria-label="Close modal" data-i18n-aria-label="modal_close_aria">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
-      </div>
-
-      <div class="um-body" id="um-body"></div>
-
-      <div class="um-footer">
-        <button type="button" class="btn btn-outline-dark" data-close-modal data-i18n="close_article">Close</button>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- Saudi PDPL Privacy Notice Modal -->
-  <dialog class="modal-dialog modal-reader" id="pdpl-modal" closedby="any" aria-labelledby="pdpl-title">
-    <div class="modal-shell">
-      <div class="modal-header">
-        <div>
-          <p class="section-index">
-            <span class="index-num tabular">PDPL</span>
-            <span class="index-slash" aria-hidden="true">/</span>
-            <span data-i18n="pdpl_kicker">Legal &amp; Compliance</span>
+          <p class="confirmation-ref">
+            <span data-i18n="confirm_ref_label">Reference</span>:
+            <strong class="tabular" id="confirm-ref-code">MV-2027-000</strong>
           </p>
-          <h2 class="modal-title" id="pdpl-title" data-i18n="pdpl_title">Saudi PDPL Privacy Notice</h2>
+          <button type="button" class="btn btn-primary" data-close-modal data-i18n="confirm_done">Return to
+            Site</button>
         </div>
-        <button type="button" class="modal-close" data-close-modal aria-label="Close modal" data-i18n-aria-label="modal_close_aria">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </button>
       </div>
+    </dialog>
 
-      <div class="um-body">
-        <p data-i18n="pdpl_p1">
-          Mirno Venture Company (Commercial Registration National Number: 7051849649) respects your privacy and handles personal data in accordance with the Personal Data Protection Law (PDPL) of the Kingdom of Saudi Arabia.
-        </p>
-        <p data-i18n="pdpl_p2">
-          Information submitted through our partnership inquiry form (such as name, organization, email, phone number, and message) is collected strictly for evaluating business, institutional, and vendor inquiries. We do not sell personal data or share it with unaffiliated third parties except as required by applicable Saudi law.
-        </p>
-        <p data-i18n="pdpl_p3">
-          To request access, correction, or deletion of your submitted contact information, email hello@mirno.sa referencing your inquiry date or reference code.
-        </p>
+    <!-- Venture Detail Modal -->
+    <dialog class="modal-dialog modal-venture" id="venture-modal" closedby="any" aria-labelledby="venture-modal-title">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <p class="section-index">
+              <span class="index-num tabular" id="vm-index">01</span>
+              <span class="index-slash" aria-hidden="true">/</span>
+              <span id="vm-sector">Education &amp; Assessment</span>
+            </p>
+            <h2 class="modal-title" id="venture-modal-title">EduVenture</h2>
+          </div>
+          <button type="button" class="modal-close" data-close-modal aria-label="Close modal"
+            data-i18n-aria-label="modal_close_aria">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="vm-image-wrap">
+          <img id="vm-image" src="assets/venture-education.jpg" alt="" width="800" height="500">
+        </div>
+
+        <div class="vm-content">
+          <p class="vm-overview" id="vm-overview"></p>
+
+          <dl class="vm-specs">
+            <div>
+              <dt data-i18n="vm_label_focus">Core Focus</dt>
+              <dd id="vm-focus"></dd>
+            </div>
+            <div>
+              <dt data-i18n="vm_label_footprint">Presence</dt>
+              <dd id="vm-footprint"></dd>
+            </div>
+          </dl>
+
+          <ul class="vm-highlights" id="vm-highlights" role="list"></ul>
+
+          <div class="vm-actions">
+            <button type="button" class="btn btn-primary" id="vm-inquire-btn">
+              <span data-i18n="vm_cta_inquire">Inquire About This Venture</span>
+              <svg class="icon-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+            <a class="btn btn-outline-dark" id="vm-external-link" href="#" target="_blank" rel="noopener noreferrer"
+              hidden>
+              <span id="vm-external-label" dir="ltr">venture.edu.sa</span>
+              <svg class="icon-external" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4.5M9.5 2.5V7.5" stroke="currentColor" stroke-width="1.25" />
+              </svg>
+            </a>
+          </div>
+        </div>
       </div>
+    </dialog>
 
-      <div class="um-footer">
-        <button type="button" class="btn btn-primary" data-close-modal data-i18n="close_article">Close</button>
+    <!-- Update Reader Drawer / Modal -->
+    <dialog class="modal-dialog modal-reader" id="update-modal" closedby="any" aria-labelledby="update-modal-title">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <p class="section-index">
+              <span class="index-num" id="um-tag">Education</span>
+              <span class="index-slash" aria-hidden="true">/</span>
+              <span class="tabular" id="um-date">12 Dec 2026</span>
+            </p>
+            <h2 class="modal-title" id="update-modal-title">Update headline</h2>
+          </div>
+          <button type="button" class="modal-close" data-close-modal aria-label="Close modal"
+            data-i18n-aria-label="modal_close_aria">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="um-body" id="um-body"></div>
+
+        <div class="um-footer">
+          <button type="button" class="btn btn-outline-dark" data-close-modal data-i18n="close_article">Close</button>
+        </div>
       </div>
-    </div>
-  </dialog>
+    </dialog>
 
-  <!-- Single polite live region for accessible announcements -->
-  <div class="visually-hidden" id="live-announcer" aria-live="polite"></div>
+    <!-- Single polite live region for accessible announcements -->
+    <div class="visually-hidden" id="live-announcer" aria-live="polite"></div>
+  </div>
 </body>
+
 </html>
